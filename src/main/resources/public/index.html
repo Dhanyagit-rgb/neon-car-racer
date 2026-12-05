@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEON//RACER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">N</span><span>NEON<span class="muted">//</span>RACER</span></div>
+      <div class="live"><span class="pulse"></span> ARCADE MODE <span class="divider">/</span> 001</div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">NIGHT DRIVE · 3D EXPERIENCE</div>
+      <h1>OWN THE <span>NIGHT.</span></h1>
+      <p class="subtitle">Dodge the traffic. Chase the high score.</p>
+    </section>
+
+    <section class="game-panel">
+      <div class="hud">
+        <div class="stat"><span class="stat-label">SCORE</span><strong id="score">000000</strong></div>
+        <div class="stat"><span class="stat-label">SPEED</span><strong><span id="speed">000</span><small> KM/H</small></strong></div>
+        <div class="stat best"><span class="stat-label">BEST</span><strong id="best">000000</strong></div>
+      </div>
+      <div class="game-wrap">
+        <div id="game" aria-label="3D racing game"></div>
+        <div class="scanlines"></div>
+        <div id="overlay" class="overlay">
+          <div class="overlay-card">
+            <div class="mini-label">SYSTEM READY</div>
+            <h2 id="overlay-title">READY TO<br><span>RACE?</span></h2>
+            <p id="overlay-copy">Use ← → or A / D to steer.<br>Avoid the neon traffic.</p>
+            <button id="start-btn">START ENGINE <span>↗</span></button>
+            <div class="key-hint">PRESS <b>ENTER</b> TO START</div>
+          </div>
+        </div>
+        <div class="corner-tag">SECTOR 01 <span>•</span> NIGHT CITY</div>
+      </div>
+      <div class="bottom-bar">
+        <div class="control-hint"><kbd>←</kbd><kbd>→</kbd> <span>STEER</span></div>
+        <div class="control-hint"><kbd>P</kbd> <span>PAUSE</span></div>
+        <div class="control-hint"><kbd>ENTER</kbd> <span>START / RESTART</span></div>
+        <div class="status"><span class="pulse"></span> ALL SYSTEMS ONLINE</div>
+      </div>
+    </section>
+    <footer><span>NEON//RACER</span><span>BUILT FOR THE NIGHT SHIFT <b>✦</b></span></footer>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
